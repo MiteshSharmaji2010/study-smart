@@ -8,52 +8,58 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #f4f7fb;
     color: #243044;
     margin: 0;
-    line-height: 1.7;
+    line-height: 1.8;
 }
+
 header {
     background: #123d32;
     color: white;
     text-align: center;
     padding: 25px 15px;
 }
+
+header h2 {
+    color: white;
+    border: none;
+}
+
 .container {
-    max-width: 950px;
+    max-width: 1100px;
     margin: 25px auto;
     padding: 15px;
 }
+
 .card {
     background: white;
-    padding: 22px;
+    padding: 23px;
     border-radius: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
     box-shadow: 0 3px 12px #00000010;
 }
+
 h2 {
     color: #147653;
     border-bottom: 2px solid #e5eee9;
     padding-bottom: 8px;
 }
+
 h3 {
     color: #145b45;
 }
-.question {
-    background: #f0f7f3;
-    border-left: 4px solid #15966d;
-    padding: 15px;
-    margin: 15px 0;
-    border-radius: 8px;
+
+p {
+    text-align: justify;
 }
-.answer {
-    background: #fff;
-    padding: 12px;
-    margin-top: 10px;
-    border-radius: 7px;
-}
+
 .back {
     display: inline-block;
     background: #15966d;
@@ -62,12 +68,70 @@ h3 {
     padding: 10px 18px;
     border-radius: 7px;
 }
+
+.question {
+    background: #f0f7f3;
+    border-left: 4px solid #15966d;
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 8px;
+}
+
+.answer {
+    background: white;
+    padding: 13px;
+    margin-top: 10px;
+    border-radius: 7px;
+}
+
+.note {
+    background: #fff8df;
+    border-left: 4px solid #e0ad27;
+    padding: 14px;
+    margin: 15px 0;
+    border-radius: 7px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #b9cfc3;
+    padding: 12px 9px;
+}
+
+th {
+    background: #dcefe5;
+    color: #123d32;
+}
+
+tr:nth-child(even) {
+    background: #f5faf7;
+}
+
 footer {
     background: #123d32;
     color: white;
     text-align: center;
     padding: 18px;
+    margin-top: 40px;
 }
+
+.small {
+    color: #65736b;
+    font-size: 14px;
+}
+
 </style>
 </head>
 
@@ -75,194 +139,725 @@ footer {
 
 <header>
     <h1>SMART STUDY</h1>
-    <h2 style="color:white;border:0;">Chapter 1 – The Living World</h2>
+    <h2>Chapter 1 – The Living World</h2>
     <p>Class 11 Biology | CBSE & HBSE</p>
 </header>
 
 <div class="container">
 
 <div class="card">
-    <a class="back" href="biology.html">← Back to Biology</a>
-    <h2>Chapter Introduction</h2>
-    <p>
-    The Living World chapter introduces us to the diversity of living
-    organisms, their characteristics, scientific naming and classification.
-    Biology is the scientific study of life and living organisms.
-    </p>
+<a class="back" href="biology.html">← Back to Biology</a>
+
+<h2>Chapter Introduction</h2>
+
+<p>
+The Living World chapter introduces us to the amazing variety of living
+organisms present on Earth. It explains how living organisms are
+identified, named and classified into different groups.
+</p>
+
+<p>
+Biology is the scientific study of life and living organisms.
+The study of living organisms helps us understand their structure,
+functions, diversity and relationships with one another.
+</p>
+
+<div class="note">
+<b>Chapter Topics:</b>
+Living organisms, biodiversity, taxonomy, systematics,
+binomial nomenclature, taxonomic categories and taxonomical aids.
 </div>
+</div>
+
 
 <div class="card">
 <h2>1. What is Living?</h2>
-<p>Living organisms are organisms that show life processes such as growth,
-metabolism, reproduction and response to their surroundings.</p>
+
+<p>
+Living organisms are organisms that show various life processes
+such as metabolism, growth, cellular organisation and the ability
+to sense and respond to their surroundings.
+</p>
 
 <h3>Characteristics of Living Organisms</h3>
-<ol>
-<li><b>Growth:</b> Living organisms increase in mass and number of cells.</li>
-<li><b>Reproduction:</b> Organisms produce new individuals of their own kind.</li>
-<li><b>Metabolism:</b> All chemical reactions taking place inside the body.</li>
-<li><b>Cellular Organisation:</b> Living organisms are made up of cells.</li>
-<li><b>Consciousness:</b> Ability to sense and respond to the environment.</li>
-</ol>
-<p><b>Important:</b> Metabolism and cellular organisation are important
-features of living organisms. Reproduction is not universal because some
-living organisms cannot reproduce.</p>
+
+<h3>1. Growth</h3>
+<p>
+Growth is the permanent increase in the size, mass or number of cells
+of an organism. Living organisms grow from inside through cell division
+and the formation of new cells. For example, a small plant grows into
+a large plant.
+</p>
+
+<h3>2. Reproduction</h3>
+<p>
+Reproduction is the biological process by which living organisms
+produce new individuals of their own kind. It helps in the continuation
+of a species. Reproduction may be sexual or asexual.
+</p>
+<p>
+Example: Humans reproduce sexually, while Amoeba reproduces through
+binary fission.
+</p>
+
+<h3>3. Metabolism</h3>
+<p>
+Metabolism means the total sum of all chemical reactions that take
+place inside the living body. These reactions help organisms obtain
+energy, grow, repair damaged parts and maintain life.
+</p>
+<p>
+Example: Photosynthesis and respiration are metabolic activities.
+</p>
+
+<h3>4. Cellular Organisation</h3>
+<p>
+All living organisms are made up of cells. A cell is the basic
+structural and functional unit of life. Some organisms consist
+of only one cell, while others are made up of many cells.
+</p>
+<p>
+Example: Amoeba is unicellular, whereas humans are multicellular.
+</p>
+
+<h3>5. Consciousness and Response to Stimuli</h3>
+<p>
+Living organisms can sense changes in their surroundings and respond
+to them. These changes are called stimuli. Responses help organisms
+protect themselves and adjust to their environment.
+</p>
+<p>
+Example: The leaves of touch-me-not plant fold when touched.
+Humans withdraw their hand after touching something hot.
+</p>
+
+<div class="note">
+<b>Important:</b> Reproduction is not a universal characteristic
+of all living organisms. For example, mules and sterile worker bees
+cannot reproduce. Metabolism and cellular organisation are important
+features of living organisms.
 </div>
+</div>
+
 
 <div class="card">
 <h2>2. Diversity in the Living World</h2>
+
 <p>
-A large variety of living organisms are present on Earth. This variety
-is called biodiversity.
+A large variety of living organisms are found on Earth. They differ
+in their shape, size, colour, structure, habitat and way of life.
+This variety of living organisms is known as biodiversity.
 </p>
-<p>Organisms differ in their shape, size, habitat, structure and way of life.</p>
+
+<p>
+Some organisms are very small and can be seen only with a microscope,
+while others are very large. Some live in water, some on land and
+some in extreme environments.
+</p>
+
+<p>
+Because there are so many different organisms, scientists arrange
+them into groups to make their study easier.
+</p>
 </div>
+
 
 <div class="card">
 <h2>3. Need for Classification</h2>
-<p>Classification is the process of arranging organisms into groups
-based on similarities and differences.</p>
+
+<p>
+Classification is the process of arranging living organisms into
+different groups on the basis of their similarities and differences.
+It makes the study of a large number of organisms systematic and easy.
+</p>
+
+<h3>Importance of Classification</h3>
 <ul>
-<li>It makes the study of organisms easier.</li>
-<li>It helps in identifying organisms.</li>
-<li>It shows relationships among organisms.</li>
-<li>It provides a systematic arrangement of biodiversity.</li>
+<li>It makes the study of organisms easier and more organised.</li>
+<li>It helps in the identification of different organisms.</li>
+<li>It helps scientists understand similarities and differences.</li>
+<li>It provides information about relationships among organisms.</li>
+<li>It helps us study the diversity of life on Earth.</li>
 </ul>
 </div>
+
 
 <div class="card">
 <h2>4. Taxonomy</h2>
-<p>
-Taxonomy is the branch of biology dealing with identification,
-nomenclature and classification of organisms.
-</p>
-<h3>Systematics</h3>
-<p>Systematics is the study of the diversity of organisms and their
-evolutionary relationships.</p>
-</div>
 
-<div class="card">
-<h2>5. Binomial Nomenclature</h2>
 <p>
-Binomial nomenclature is the scientific system of naming organisms
-using two words: the genus name and the specific epithet.
+Taxonomy is the branch of biology that deals with the identification,
+nomenclature and classification of living organisms. It provides
+a systematic way to identify organisms and give them scientific names.
 </p>
-<h3>Rules</h3>
+
+<h3>Main Activities of Taxonomy</h3>
+
 <ol>
-<li>Scientific names are generally Latin or Latinised.</li>
-<li>The first word represents the genus.</li>
-<li>The second word is the specific epithet.</li>
-<li>The genus name begins with a capital letter.</li>
-<li>The specific epithet begins with a small letter.</li>
-<li>Printed scientific names are written in italics.</li>
-<li>When handwritten, both words are underlined separately.</li>
+<li><b>Identification:</b> Recognising an organism and determining
+which organism it is.</li>
+
+<li><b>Nomenclature:</b> Giving a scientific name to an organism
+according to accepted international rules.</li>
+
+<li><b>Classification:</b> Arranging organisms into different groups
+based on their similarities and differences.</li>
 </ol>
-<p><b>Example:</b> <i>Homo sapiens</i> (human being).</p>
 </div>
 
+
 <div class="card">
-<h2>6. Taxonomic Categories</h2>
-<p>Taxonomic categories are different levels used in the classification
-of organisms.</p>
-<p><b>Main hierarchy:</b></p>
+<h2>5. Systematics</h2>
+
 <p>
-Species → Genus → Family → Order → Class → Phylum/Division → Kingdom
+Systematics is the branch of biology that deals with the study
+of the diversity of organisms and their evolutionary relationships.
+It helps scientists understand how different organisms are related
+to one another and how they have changed over time.
 </p>
+
+<div class="note">
+<b>Remember:</b> Taxonomy mainly deals with identification,
+naming and classification, while systematics also considers
+the evolutionary relationships among organisms.
+</div>
+</div>
+
+
+<div class="card">
+<h2>6. Binomial Nomenclature</h2>
+
+<p>
+Binomial nomenclature is the scientific system of naming living
+organisms in which each organism is given a two-word scientific name.
+The first word represents the genus and the second word represents
+the specific epithet.
+</p>
+
+<p>
+This system was popularised by Carolus Linnaeus. It helps scientists
+around the world use the same scientific name for an organism,
+even when its common name is different in different languages.
+</p>
+
+<h3>Example</h3>
+<p><b>Human:</b> <i>Homo sapiens</i></p>
 <ul>
-<li><b>Species:</b> Basic unit of classification.</li>
+<li><i>Homo</i> = Genus</li>
+<li><i>sapiens</i> = Specific epithet</li>
+</ul>
+
+<h3>Rules of Binomial Nomenclature</h3>
+<ol>
+<li>Scientific names generally have two words.</li>
+<li>The names are usually Latin or Latinised.</li>
+<li>The first word represents the genus.</li>
+<li>The second word represents the specific epithet.</li>
+<li>The genus name starts with a capital letter.</li>
+<li>The specific epithet starts with a small letter.</li>
+<li>When printed, scientific names are written in italics.</li>
+<li>When handwritten, both words are underlined separately.</li>
+<li>The name of the author may be written after the scientific name
+in abbreviated form.</li>
+</ol>
+
+<h3>More Examples</h3>
+<ul>
+<li>Human – <i>Homo sapiens</i></li>
+<li>Mango – <i>Mangifera indica</i></li>
+<li>Housefly – <i>Musca domestica</i></li>
+<li>Wheat – <i>Triticum aestivum</i></li>
+</ul>
+</div>
+
+
+<div class="card">
+<h2>7. Taxonomic Categories and Hierarchy</h2>
+
+<p>
+Taxonomic categories are the different levels or ranks used in
+the classification of living organisms. These categories are arranged
+in a fixed order, from the smallest basic unit to the largest group.
+</p>
+
+<h3>Correct Order of Taxonomic Hierarchy</h3>
+
+<div class="note">
+<b>Species → Genus → Family → Order → Class → Phylum/Division → Kingdom</b>
+</div>
+
+<p>
+As we move from species towards kingdom, the number of organisms
+included in each group increases, but the similarities among all
+members generally decrease.
+</p>
+
+<h3>1. Species (जाति)</h3>
+<p>
+Species is the basic and smallest unit of classification. It includes
+organisms that share many common characteristics and are considered
+closely related. In sexually reproducing organisms, members of a
+species generally can interbreed under natural conditions and produce
+fertile offspring.
+</p>
+<p><b>Example:</b> <i>Homo sapiens</i> is the species name of modern humans.</p>
+
+<h3>2. Genus (वंश)</h3>
+<p>
+A genus is a group of closely related species that share several
+important characteristics. Different species placed in the same
+genus are more similar to each other than to species belonging
+to other genera.
+</p>
+<p><b>Example:</b> <i>Panthera</i> is a genus that includes
+lion, tiger and leopard.</p>
+
+<h3>3. Family (कुल)</h3>
+<p>
+A family is a taxonomic category that contains one or more related
+genera. The organisms belonging to the same family share some
+important similarities, but they may also have differences.
+</p>
+<p><b>Example:</b> Felidae is the family that includes cats,
+lions, tigers and leopards.</p>
+
+<h3>4. Order (गण)</h3>
+<p>
+An order is a taxonomic category that contains related families.
+The organisms included in an order have certain common features,
+although the similarities are fewer than those found within a family.
+</p>
+<p><b>Example:</b> Carnivora is an order that includes families
+such as Felidae and Canidae.</p>
+
+<h3>5. Class (वर्ग)</h3>
+<p>
+A class is a taxonomic category that contains related orders.
+Organisms belonging to the same class share important characteristics
+in their body structure and organisation.
+</p>
+<p><b>Example:</b> Mammalia is a class that includes humans,
+dogs, cats, cows and whales.</p>
+
+<h3>6. Phylum (संघ)</h3>
+<p>
+A phylum is a taxonomic category that contains related classes
+of animals. Organisms belonging to the same phylum share certain
+basic features of body organisation.
+</p>
+<p><b>Example:</b> Chordata is a phylum that includes animals
+such as fishes, amphibians, reptiles, birds and mammals.
+</p>
+
+<p>
+In plant classification, the term Division is commonly used
+instead of Phylum.
+</p>
+
+<h3>7. Kingdom (जगत)</h3>
+<p>
+Kingdom is the largest and highest category in this basic taxonomic
+hierarchy. It contains different phyla in animals or different
+divisions in plants. Organisms included in a kingdom may show
+many differences but share certain broad characteristics.
+</p>
+<p><b>Example:</b> Animalia includes animals, while Plantae
+includes plants.</p>
+</div>
+
+
+<div class="card">
+<h2>8. Examples of Taxonomic Hierarchy</h2>
+
+<h3>A. Human Classification</h3>
+
+<div class="table-wrap">
+<table>
+<tr>
+<th>Category</th>
+<th>Human Classification</th>
+</tr>
+<tr><td>Kingdom</td><td>Animalia</td></tr>
+<tr><td>Phylum</td><td>Chordata</td></tr>
+<tr><td>Class</td><td>Mammalia</td></tr>
+<tr><td>Order</td><td>Primata</td></tr>
+<tr><td>Family</td><td>Hominidae</td></tr>
+<tr><td>Genus</td><td><i>Homo</i></td></tr>
+<tr><td>Species</td><td><i>Homo sapiens</i></td></tr>
+</table>
+</div>
+
+<h3>B. Housefly Classification</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Category</th><th>Housefly Classification</th></tr>
+<tr><td>Kingdom</td><td>Animalia</td></tr>
+<tr><td>Phylum</td><td>Arthropoda</td></tr>
+<tr><td>Class</td><td>Insecta</td></tr>
+<tr><td>Order</td><td>Diptera</td></tr>
+<tr><td>Family</td><td>Muscidae</td></tr>
+<tr><td>Genus</td><td><i>Musca</i></td></tr>
+<tr><td>Species</td><td><i>Musca domestica</i></td></tr>
+</table>
+</div>
+
+<h3>C. Mango Classification</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Category</th><th>Mango Classification</th></tr>
+<tr><td>Kingdom</td><td>Plantae</td></tr>
+<tr><td>Division</td><td>Angiospermae</td></tr>
+<tr><td>Class</td><td>Dicotyledonae</td></tr>
+<tr><td>Order</td><td>Sapindales</td></tr>
+<tr><td>Family</td><td>Anacardiaceae</td></tr>
+<tr><td>Genus</td><td><i>Mangifera</i></td></tr>
+<tr><td>Species</td><td><i>Mangifera indica</i></td></tr>
+</table>
+</div>
+
+<h3>D. Wheat Classification</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Category</th><th>Wheat Classification</th></tr>
+<tr><td>Kingdom</td><td>Plantae</td></tr>
+<tr><td>Division</td><td>Angiospermae</td></tr>
+<tr><td>Class</td><td>Monocotyledonae</td></tr>
+<tr><td>Order</td><td>Poales</td></tr>
+<tr><td>Family</td><td>Poaceae</td></tr>
+<tr><td>Genus</td><td><i>Triticum</i></td></tr>
+<tr><td>Species</td><td><i>Triticum aestivum</i></td></tr>
+</table>
+</div>
+</div>
+
+
+<div class="card">
+<h2>9. NCERT Table 1.1 – Organisms with their Taxonomic Categories</h2>
+
+<p>
+This table gives the taxonomic classification of four organisms:
+Man, Housefly, Mango and Wheat.
+</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Common Name</th>
+<th>Biological Name</th>
+<th>Genus</th>
+<th>Family</th>
+<th>Order</th>
+<th>Class</th>
+<th>Phylum / Division</th>
+<th>Kingdom</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Man</td>
+<td><i>Homo sapiens</i></td>
+<td><i>Homo</i></td>
+<td>Hominidae</td>
+<td>Primata</td>
+<td>Mammalia</td>
+<td>Chordata</td>
+<td>Animalia</td>
+</tr>
+
+<tr>
+<td>Housefly</td>
+<td><i>Musca domestica</i></td>
+<td><i>Musca</i></td>
+<td>Muscidae</td>
+<td>Diptera</td>
+<td>Insecta</td>
+<td>Arthropoda</td>
+<td>Animalia</td>
+</tr>
+
+<tr>
+<td>Mango</td>
+<td><i>Mangifera indica</i></td>
+<td><i>Mangifera</i></td>
+<td>Anacardiaceae</td>
+<td>Sapindales</td>
+<td>Dicotyledonae</td>
+<td>Angiospermae</td>
+<td>Plantae</td>
+</tr>
+
+<tr>
+<td>Wheat</td>
+<td><i>Triticum aestivum</i></td>
+<td><i>Triticum</i></td>
+<td>Poaceae</td>
+<td>Poales</td>
+<td>Monocotyledonae</td>
+<td>Angiospermae</td>
+<td>Plantae</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="note">
+<b>How to understand this table:</b>
+Man and Housefly belong to Kingdom Animalia, whereas Mango and Wheat
+belong to Kingdom Plantae. Mango is a dicot plant and Wheat is a
+monocot plant.
+</div>
+
+<p class="small">
+Note: This is an educational HTML table based on the NCERT taxonomic
+categories. Scroll horizontally on a mobile screen to view all columns.
+</p>
+</div>
+
+
+<div class="card">
+<h2>10. Taxonomical Aids</h2>
+
+<p>
+Taxonomical aids are the tools, collections and resources used by
+scientists to identify, name and study different organisms.
+They help in the systematic study of biodiversity.
+</p>
+
+<h3>1. Herbarium</h3>
+<p>
+A herbarium is a collection of dried, pressed and preserved plant
+specimens mounted on sheets. Each sheet generally contains information
+such as the scientific name, family, collection date and place.
+Herbaria are useful for identification and research.
+</p>
+
+<h3>2. Botanical Gardens</h3>
+<p>
+Botanical gardens are places where different kinds of living plants
+are grown, maintained and labelled. They help students and scientists
+study plants and learn about plant diversity.
+</p>
+
+<h3>3. Museums</h3>
+<p>
+Biological museums contain preserved plant and animal specimens
+for study and reference. Specimens may be preserved in containers
+or displayed in different forms.
+</p>
+
+<h3>4. Zoological Parks</h3>
+<p>
+Zoological parks are places where wild animals are kept in protected
+environments under human care. People can observe different animals
+and learn about their behaviour and characteristics.
+</p>
+
+<h3>5. Key</h3>
+<p>
+A taxonomic key is a tool used to identify organisms. It works by
+using pairs of contrasting characters. At each step, the user chooses
+the character that matches the organism and moves towards its identity.
+</p>
+
+<h3>6. Flora</h3>
+<p>
+Flora is a book or account that provides information about the plant
+species found in a particular geographical area. It helps in identifying
+plants of that region.
+</p>
+
+<h3>7. Manual</h3>
+<p>
+A manual provides information that helps people identify the names
+and characteristics of species found in a particular area.
+</p>
+
+<h3>8. Monograph</h3>
+<p>
+A monograph is a detailed scientific account of a single taxonomic
+group. It contains information about the organisms belonging to
+that group.
+</p>
+</div>
+
+
+<div class="card">
+<h2>11. Important Definitions – Quick Revision</h2>
+
+<ul>
+<li><b>Biology:</b> Scientific study of life and living organisms.</li>
+
+<li><b>Biodiversity:</b> The variety of different living organisms
+present in a particular area or on the entire Earth.</li>
+
+<li><b>Growth:</b> Permanent increase in the size, mass or number
+of cells of an organism.</li>
+
+<li><b>Metabolism:</b> Total sum of all chemical reactions taking
+place inside a living organism.</li>
+
+<li><b>Taxonomy:</b> Branch of biology dealing with identification,
+nomenclature and classification of organisms.</li>
+
+<li><b>Systematics:</b> Study of the diversity of organisms and
+their evolutionary relationships.</li>
+
+<li><b>Binomial Nomenclature:</b> Scientific naming system in which
+each organism is given a two-word name.</li>
+
+<li><b>Species:</b> Basic unit of classification consisting of
+closely related organisms.</li>
+
 <li><b>Genus:</b> Group of closely related species.</li>
+
 <li><b>Family:</b> Group of related genera.</li>
+
 <li><b>Order:</b> Group of related families.</li>
+
 <li><b>Class:</b> Group of related orders.</li>
-<li><b>Phylum:</b> Group of related classes in animals.</li>
-<li><b>Division:</b> Term commonly used for major plant groups.</li>
-<li><b>Kingdom:</b> Highest category in this hierarchy.</li>
+
+<li><b>Phylum:</b> Group of related classes in animal classification.</li>
+
+<li><b>Kingdom:</b> Highest major category in the basic taxonomic hierarchy.</li>
+
+<li><b>Herbarium:</b> Collection of dried, pressed and preserved
+plant specimens.</li>
 </ul>
 </div>
 
-<div class="card">
-<h2>7. Taxonomical Aids</h2>
-<p>Taxonomical aids are tools and collections that help in identifying
-and studying organisms.</p>
-<ul>
-<li><b>Herbarium:</b> Collection of dried, pressed and preserved plant specimens.</li>
-<li><b>Botanical Gardens:</b> Places where living plants are grown and labelled.</li>
-<li><b>Museums:</b> Collections of preserved plant and animal specimens.</li>
-<li><b>Zoological Parks:</b> Places where wild animals are kept in protected environments.</li>
-<li><b>Key:</b> Tool used to identify organisms through contrasting characters.</li>
-<li><b>Flora:</b> Account of plant species found in a particular area.</li>
-<li><b>Manual:</b> Provides information to help identify names of species in an area.</li>
-<li><b>Monograph:</b> Detailed information about one taxonomic group.</li>
-</ul>
-</div>
 
 <div class="card">
-<h2>8. Important Definitions</h2>
-<ul>
-<li><b>Biology:</b> Scientific study of life.</li>
-<li><b>Biodiversity:</b> Variety of living organisms.</li>
-<li><b>Taxonomy:</b> Identification, nomenclature and classification.</li>
-<li><b>Systematics:</b> Study of diversity and evolutionary relationships.</li>
-<li><b>Species:</b> Basic unit of classification.</li>
-<li><b>Metabolism:</b> Sum of chemical reactions in an organism.</li>
-<li><b>Herbarium:</b> Collection of preserved plant specimens.</li>
-</ul>
-</div>
-
-<div class="card">
-<h2>9. Important Questions</h2>
+<h2>12. Important Questions and Answers</h2>
 
 <div class="question">
 <b>Q1. What is biodiversity?</b>
-<div class="answer"><b>Answer:</b> Biodiversity is the variety of living organisms found on Earth.</div>
+<div class="answer">
+<b>Answer:</b> Biodiversity refers to the variety of living organisms
+found on Earth or in a particular area. It includes different plants,
+animals and microorganisms.
+</div>
 </div>
 
 <div class="question">
-<b>Q2. Define taxonomy.</b>
-<div class="answer"><b>Answer:</b> Taxonomy is the branch of biology concerned with identification, nomenclature and classification of organisms.</div>
+<b>Q2. What is taxonomy?</b>
+<div class="answer">
+<b>Answer:</b> Taxonomy is the branch of biology that deals with
+identification, nomenclature and classification of living organisms.
+It helps arrange organisms into systematic groups.
+</div>
 </div>
 
 <div class="question">
 <b>Q3. What is binomial nomenclature?</b>
-<div class="answer"><b>Answer:</b> It is a scientific naming system in which each organism is given a two-word name consisting of genus and specific epithet.</div>
+<div class="answer">
+<b>Answer:</b> Binomial nomenclature is a scientific system of naming
+organisms using two words. The first word represents the genus
+and the second word represents the specific epithet.
+Example: <i>Homo sapiens</i>.
+</div>
 </div>
 
 <div class="question">
 <b>Q4. What is the basic unit of classification?</b>
-<div class="answer"><b>Answer:</b> Species is the basic unit of classification.</div>
+<div class="answer">
+<b>Answer:</b> Species is the basic unit of classification.
+It includes closely related organisms that share many common
+characteristics.
+</div>
 </div>
 
 <div class="question">
 <b>Q5. What is a herbarium?</b>
-<div class="answer"><b>Answer:</b> A herbarium is a collection of dried, pressed and preserved plant specimens arranged systematically.</div>
+<div class="answer">
+<b>Answer:</b> A herbarium is a collection of dried, pressed and
+preserved plant specimens. These specimens are arranged on sheets
+with information for identification and scientific study.
+</div>
 </div>
 
 <div class="question">
-<b>Q6. Write the taxonomic hierarchy.</b>
-<div class="answer"><b>Answer:</b> Species → Genus → Family → Order → Class → Phylum/Division → Kingdom.</div>
+<b>Q6. Write the taxonomic hierarchy in correct order.</b>
+<div class="answer">
+<b>Answer:</b>
+Species → Genus → Family → Order → Class → Phylum/Division → Kingdom.
 </div>
 </div>
 
+<div class="question">
+<b>Q7. What is the difference between taxonomy and systematics?</b>
+<div class="answer">
+<b>Answer:</b> Taxonomy deals with identification, naming and
+classification of organisms. Systematics includes the study of
+organism diversity and their evolutionary relationships.
+</div>
+</div>
+
+<div class="question">
+<b>Q8. Why is classification important?</b>
+<div class="answer">
+<b>Answer:</b> Classification makes the study of organisms easier
+and systematic. It helps in identification, comparison and
+understanding the relationships among different organisms.
+</div>
+</div>
+
+<div class="question">
+<b>Q9. What is a taxonomic key?</b>
+<div class="answer">
+<b>Answer:</b> A taxonomic key is a tool used for identifying organisms
+through pairs of contrasting characters. It helps determine the
+correct identity of an organism.
+</div>
+</div>
+
+<div class="question">
+<b>Q10. Name the seven main taxonomic categories.</b>
+<div class="answer">
+<b>Answer:</b> The seven main categories are Species, Genus, Family,
+Order, Class, Phylum/Division and Kingdom.
+</div>
+</div>
+
+</div>
+
+
 <div class="card">
-<h2>10. Quick Revision</h2>
+<h2>13. Quick Revision – Remember These Points</h2>
+
 <ul>
+<li>Biology is the scientific study of life.</li>
+<li>Biodiversity means the variety of living organisms.</li>
 <li>Species is the basic unit of classification.</li>
-<li>Binomial nomenclature has two parts.</li>
+<li>Taxonomy includes identification, nomenclature and classification.</li>
+<li>Systematics also studies evolutionary relationships.</li>
+<li>Binomial nomenclature uses two words.</li>
 <li>Genus starts with a capital letter.</li>
 <li>Specific epithet starts with a small letter.</li>
-<li>Metabolism is a defining feature of living organisms.</li>
+<li>Printed scientific names are written in italics.</li>
+<li>Metabolism includes all chemical reactions in an organism.</li>
 <li>Herbarium contains preserved plant specimens.</li>
+<li>Plants commonly use the term Division instead of Phylum.</li>
 </ul>
 </div>
 
+
 <div class="card">
-<h2>NCERT Exercise Solutions</h2>
+<h2>14. NCERT Exercise Solutions</h2>
+
 <p>
-Detailed exercise-wise NCERT questions and answers will be added
-in the next update. The six important questions above are revision
-questions, not the complete NCERT exercise.
+The questions in the Important Questions section above are revision
+questions. They are not a replacement for the complete NCERT exercise.
+</p>
+
+<p>
+The complete NCERT exercise will be added separately after checking
+the current textbook edition, including all question parts and
+step-by-step answers.
 </p>
 </div>
+
 
 <div class="card">
 <a class="back" href="biology.html">← Back to Biology Chapters</a>
